@@ -226,8 +226,8 @@ Abaixo algumas iterações necessarios para completar o trabalho
 
 ├── README.md                              
 ├── TRANSCRICAO.md                         
-├── docs/
-│   ├── PRD.md                             
+├── docs/  
+│   ├── PRD.md                                
 │   ├── RFC.md                              
 │   ├── FDD.md                              
 │   ├── TRACKER.md                          
